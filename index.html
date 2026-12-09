@@ -1,78 +1,176 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR" data-lang="pt">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ismael Lunkes | Backend Engineer</title>
-
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="enhanced.css">
-<link rel="stylesheet" href="ultra.css">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ismael Lunkes · Senior Fullstack Software Engineer</title>
+<meta name="description" content="Engenheiro de software fullstack em Java. Desenvolve o SGN, sistema de gestão educacional do SENAI/SC usado por mais de 70 mil pessoas.">
+<meta property="og:title" content="Ismael Lunkes · Senior Fullstack Software Engineer">
+<meta property="og:description" content="Java, Spring Boot e Jakarta EE em um sistema de gestão educacional usado por mais de 70 mil pessoas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ismaellunkes.github.io/">
+<meta name="theme-color" content="#F3F5F2">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
-
 <body>
+<a class="pular" href="#conteudo"><span lang="pt">Pular para o conteúdo</span><span lang="en">Skip to content</span></a>
 
-<header class="hero">
-  <div class="container">
-    <h1>Ismael Lunkes</h1>
-    <p>Backend Engineer | Java | APIs | Mensageria</p>
-
-    <div class="buttons">
-      <a href="#projects" class="btn">Ver Projetos</a>
-      <a href="https://github.com/ismaellunkes" class="btn secondary">GitHub</a>
-    </div>
-  </div>
+<header class="topo">
+  <a class="marca" href="#" aria-label="Ismael Lunkes, início"><img src="assets/favicon.svg" alt="" width="28" height="28"> Ismael Lunkes</a>
+  <nav aria-label="Seções">
+    <a href="#trabalho"><span lang="pt">Trabalho</span><span lang="en">Work</span></a>
+    <a href="#trajetoria"><span lang="pt">Trajetória</span><span lang="en">Career</span></a>
+    <a href="#contato"><span lang="pt">Contato</span><span lang="en">Contact</span></a>
+    <button type="button" class="idioma" id="idioma" aria-label="Mudar idioma / Switch language"><span lang="pt">English</span><span lang="en">Português</span></button>
+  </nav>
 </header>
 
-<section class="about container">
-  <h2>Sobre</h2>
-  <p>
-    Desenvolvedor backend com experiência em Java, mensageria e APIs escaláveis.
-    Foco em performance, boas práticas e arquitetura moderna.
+<main id="conteudo">
+
+<section class="abertura" aria-labelledby="titulo">
+  <div class="abertura-texto">
+    <p class="quem">Ismael Lunkes · Senior Fullstack Software Engineer</p>
+    <h1 id="titulo">
+      <span lang="pt">Escrevo o software que mais de 70&nbsp;mil estudantes, professores e secretarias usam para estudar, ensinar e se matricular.</span>
+      <span lang="en">I build the software that more than 70,000 students, teachers and school staff use to learn, teach and enroll.</span>
+    </h1>
+    <p class="linha-fina">
+      <span lang="pt">Java, Spring Boot e Jakarta EE no SGN, o sistema de gestão educacional do SENAI/SC. De Indaial, Santa Catarina.</span>
+      <span lang="en">Java, Spring Boot and Jakarta EE on SGN, SENAI/SC's education management system. Based in Indaial, Santa Catarina, Brazil.</span>
+    </p>
+    <p class="acoes">
+      <a class="botao" href="#contato"><span lang="pt">Entrar em contato</span><span lang="en">Get in touch</span></a>
+      <a class="botao secundario" href="https://github.com/ismaellunkes"><span lang="pt">Ver o GitHub</span><span lang="en">See GitHub</span></a>
+    </p>
+  </div>
+  <figure class="chamada" aria-labelledby="chamada-legenda">
+    <canvas id="chamada" role="img" aria-label="Grade com 7 mil quadrados, um para cada 10 pessoas que usam o SGN"></canvas>
+    <figcaption id="chamada-legenda">
+      <span lang="pt">Cada quadrado representa 10 pessoas que usam o SGN: são 7 mil quadrados.</span>
+      <span lang="en">Each square stands for 10 people who use SGN: 7,000 squares in all.</span>
+    </figcaption>
+  </figure>
+</section>
+
+<section id="trabalho" class="faixa" aria-labelledby="trabalho-t">
+  <h2 id="trabalho-t"><span lang="pt">O que eu construo</span><span lang="en">What I build</span></h2>
+
+  <div class="frentes">
+    <article class="frente principal">
+      <h3><span lang="pt">Gestão educacional em escala</span><span lang="en">Education management at scale</span></h3>
+      <p class="onde">SENAI Soluções Digitais · <span lang="pt">desde 2021</span><span lang="en">since 2021</span></p>
+      <p>
+        <span lang="pt">No time do SGN, desenvolvo e mantenho o que a secretaria acadêmica, os professores e os estudantes usam no dia a dia: compra de cursos e matrícula, acompanhamento da vida acadêmica e as regras que a educação profissional exige. Trabalho do banco de dados à interface, resolvendo problemas em produção e entregando projetos novos.</span>
+        <span lang="en">On the SGN team, I build and maintain what the academic office, teachers and students rely on every day: course purchase and enrollment, academic record tracking and the rules vocational education demands. I work from the database to the interface, fixing production issues and shipping new projects.</span>
+      </p>
+      <ul class="pilhas" aria-label="Tecnologias">
+        <li>Java</li><li>Jakarta EE</li><li>JSF / PrimeFaces</li><li>Spring Boot</li><li>REST</li><li>JPA / Hibernate</li><li>SQL</li>
+      </ul>
+    </article>
+
+    <article class="frente">
+      <h3><span lang="pt">Um servidor em casa, tratado como produção</span><span lang="en">A home server run like production</span></h3>
+      <p>
+        <span lang="pt">Meu laboratório pessoal: Debian sem interface gráfica, serviços em Docker e um portal web próprio em React e Quarkus com PostgreSQL. Tem CI, deploy contínuo com verificação de saúde e volta automática de versão, HTTPS por trás de uma VPN mesh sem portas abertas, importação de dados validada por schema e backup criptografado com testes de restauração.</span>
+        <span lang="en">My personal lab: headless Debian, Docker services and my own web portal in React and Quarkus with PostgreSQL. It has CI, continuous deployment with health checks and automatic rollback, HTTPS behind a mesh VPN with no open ports, schema-validated data imports and encrypted backups with restore tests.</span>
+      </p>
+      <ul class="pilhas" aria-label="Tecnologias">
+        <li>Quarkus</li><li>Java 21</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>Flyway</li><li>Docker</li><li>GitHub Actions</li>
+      </ul>
+    </article>
+
+    <article class="frente">
+      <h3><span lang="pt">IA aplicada a sistemas Java</span><span lang="en">Applied AI for Java systems</span></h3>
+      <p>
+        <span lang="pt">Especialização em Ciência de Dados e Inteligência Artificial em andamento. Estudo e aplico RAG, agentes e ajuste fino de modelos, e integro LLMs a aplicações Java de forma que caibam em sistemas reais, com regras de negócio e dados de verdade.</span>
+        <span lang="en">Currently completing a specialization in Data Science and AI. I study and apply RAG, agents and model fine-tuning, and integrate LLMs into Java applications in ways that fit real systems with real business rules and data.</span>
+      </p>
+      <ul class="pilhas" aria-label="Tecnologias">
+        <li>RAG</li><li>Agentes</li><li>Fine-tuning</li><li>OpenAI + Java</li><li>Domain-Driven Design</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="trajetoria" class="faixa" aria-labelledby="trajetoria-t">
+  <h2 id="trajetoria-t"><span lang="pt">Do quadro ao servidor</span><span lang="en">From the classroom to the server</span></h2>
+  <p class="intro">
+    <span lang="pt">Antes de escrever sistemas para a educação, eu estava na sala de aula. Isso me deixou o hábito de explicar bem e documentar o que construo.</span>
+    <span lang="en">Before writing software for education, I was in the classroom. It left me with the habit of explaining clearly and documenting what I build.</span>
   </p>
+  <ol class="linha">
+    <li>
+      <span class="ano">2021 –</span>
+      <div><h3>SENAI Soluções Digitais</h3>
+      <p><span lang="pt">Desenvolvedor Web/Java Fullstack no SGN, gestão educacional com mais de 70 mil usuários ativos.</span><span lang="en">Web/Java Fullstack Developer on SGN, an education management system with 70,000+ active users.</span></p></div>
+    </li>
+    <li>
+      <span class="ano">2019</span>
+      <div><h3>FIESC</h3>
+      <p><span lang="pt">Técnico de suporte: redes, computadores e sistemas de colaboradores e alunos.</span><span lang="en">IT support technician for networks, computers and systems used by staff and students.</span></p></div>
+    </li>
+    <li>
+      <span class="ano">2016</span>
+      <div><h3>Unijuí</h3>
+      <p><span lang="pt">Assistente de planejamento: extração de dados em SQL para pesquisas em economia e gestão pública.</span><span lang="en">Planning assistant: SQL data extraction for research in economics and public management.</span></p></div>
+    </li>
+    <li>
+      <span class="ano">2014</span>
+      <div><h3>Unimed Noroeste/RS</h3>
+      <p><span lang="pt">Programador de sistemas: CRM modular para operadora de planos de saúde, em Java e Hibernate.</span><span lang="en">Systems programmer: a modular CRM for a health insurance provider in Java and Hibernate.</span></p></div>
+    </li>
+    <li>
+      <span class="ano">2012</span>
+      <div><h3>SENAI/PR</h3>
+      <p><span lang="pt">Professor do curso técnico em informática e integrante da coordenação pedagógica, em São José dos Pinhais.</span><span lang="en">Teacher in the IT technical program and member of its coordination team in São José dos Pinhais.</span></p></div>
+    </li>
+    <li>
+      <span class="ano">2008</span>
+      <div><h3>Unijuí</h3>
+      <p><span lang="pt">Estágio em informática e bolsa de extensão: o portal do projeto Gestão Social e Cidadania, em JavaScript e SQL, com duas publicações.</span><span lang="en">IT internship and an extension grant: the portal for the Social Management and Citizenship project in JavaScript and SQL, with two publications.</span></p></div>
+    </li>
+  </ol>
 </section>
 
-<section class="skills container">
-  <h2>Stack Técnica</h2>
-  <div class="grid">
-    <span>Java</span>
-    <span>Spring Boot</span>
-    <span>REST APIs</span>
-    <span>ActiveMQ</span>
-    <span>JUnit</span>
-    <span>Docker</span>
-    <span>CI/CD</span>
-    <span>SQL</span>
-  </div>
+<section class="faixa estudo" aria-labelledby="estudo-t">
+  <h2 id="estudo-t"><span lang="pt">Formação</span><span lang="en">Education</span></h2>
+  <dl class="formacao">
+    <div><dt><span lang="pt">Especialização em Ciência de Dados e Inteligência Artificial</span><span lang="en">Specialization in Data Science and Artificial Intelligence</span></dt>
+      <dd>UniSENAI Santa Catarina · <span lang="pt">em conclusão</span><span lang="en">in progress</span></dd></div>
+    <div><dt><span lang="pt">Especialização em Tecnologias do Ecossistema Java</span><span lang="en">Specialization in Java Ecosystem Technologies</span></dt>
+      <dd>UTFPR · 2021 – 2022</dd></div>
+    <div><dt><span lang="pt">Bacharelado em Sistemas de Informação</span><span lang="en">B.Sc. in Information Systems</span></dt>
+      <dd>Unijuí · 2006 – 2011</dd></div>
+    <div><dt><span lang="pt">Certificações</span><span lang="en">Certifications</span></dt>
+      <dd><span lang="pt">Arquitetura Java com Domain-Driven Design; GPT e Java: integração com a OpenAI</span><span lang="en">Java architecture with Domain-Driven Design; GPT and Java: integrating with OpenAI</span></dd></div>
+    <div><dt><span lang="pt">Idiomas</span><span lang="en">Languages</span></dt>
+      <dd><span lang="pt">Português nativo, inglês profissional</span><span lang="en">Native Portuguese, professional English</span></dd></div>
+  </dl>
 </section>
 
-<section id="projects" class="projects container">
-  <h2>Projetos</h2>
-
-  <div class="card">
-    <h3>API de Pedidos</h3>
-    <p>Spring Boot + JWT + arquitetura limpa</p>
-  </div>
-
-  <div class="card">
-    <h3>Sistema Acadêmico</h3>
-    <p>JSF + PrimeFaces</p>
-  </div>
-
-  <div class="card">
-    <h3>Processamento Assíncrono</h3>
-    <p>Integração com ActiveMQ</p>
-  </div>
-
+<section id="contato" class="contato" aria-labelledby="contato-t">
+  <h2 id="contato-t"><span lang="pt">Vamos conversar</span><span lang="en">Let's talk</span></h2>
+  <p>
+    <span lang="pt">Para vagas, projetos ou uma troca de ideias sobre Java, sistemas educacionais ou IA aplicada.</span>
+    <span lang="en">For roles, projects or a conversation about Java, education systems or applied AI.</span>
+  </p>
+  <ul class="canais">
+    <li><a href="mailto:lunkes86@gmail.com">lunkes86@gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/in/ismaellunkes/">LinkedIn</a></li>
+    <li><a href="https://github.com/ismaellunkes">GitHub</a></li>
+  </ul>
 </section>
 
-<footer>
-  <p>© 2026 - Ismael Lunkes</p>
+</main>
+
+<footer class="rodape">
+  <p><span lang="pt">Página feita à mão, sem framework, hospedada no GitHub Pages.</span><span lang="en">Hand-built page, no framework, hosted on GitHub Pages.</span> © 2026 Ismael Lunkes</p>
 </footer>
 
-<script src="script.js"></script>
-<script src="particles.js"></script>
-
+<script src="assets/site.js"></script>
 </body>
 </html>
